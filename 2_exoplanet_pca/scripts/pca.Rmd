@@ -1,0 +1,22 @@
+---
+title: "pca_exoplanets"
+output: html_document
+date: "2026-12-22"
+---
+
+```{r}
+
+ea <- read.csv("stats-modelling/1_exoplanet_clustering/data/processed/processed_nasa_exoplanet_archive.csv")
+vars <- c("pl_orbper", "pl_rade", "pl_masse", "st_teff", "st_rad", "st_mass")
+log_vars <- paste0("log_", vars)
+for (i in seq_along(log_vars)){
+  ea[log_vars[i]] <- log(ea[,i+2])
+}
+
+pca <- prcomp(na.omit(ea[,c(9:12, 14)]), scale=TRUE)
+str(pca, give.attr = FALSE)
+pca$rotation
+plot(pca$x[,1:2])
+biplot(pca, cex=0.5)
+
+```

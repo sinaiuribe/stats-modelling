@@ -3,7 +3,7 @@
 This project is for self learning the statistical modelling module at UZH. I will go trough the 13 presented topics and apply each different model to a different dataset which will also be analysed.
 
 ## Topics and Hypothesis
-1. Clustering: Clustering planets into planet groups using Nasa Data with over 6'000 exoplanets.
+1. Clustering: Clustering planets into planet groups using mainly planet orbit and planet radius (Dataset: NASA Exoplanet Archive with over 6'000 exoplanets).
 2. PCA: (-)
 3. Resampling: (-)
 4. Classification: (-)

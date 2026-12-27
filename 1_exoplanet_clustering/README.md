@@ -1,4 +1,4 @@
-# Clustering planets into planet groups using Nasa Data with over 6'000 exoplanets.
+# Clustering planets into planet groups using mainly planet orbit and planet radius (Dataset: NASA Exoplanet Archive with over 6'000 exoplanets).
 
 - 1. Data cleaning with Python pandas
 - 2. Defining which variables to use
@@ -12,7 +12,7 @@
     - Log all data
     - Clustering with pl_orbper and pl_rade
     - Clustering with the other variables
-    - Using clusterin methods HC (Complete, Single, Ward), k-means, model based
+    - Using clustering methods HC (Complete, Single, Ward), k-means, model based
     - Outputing different cluster classification
 - 4. Checking best cluster quality
 
